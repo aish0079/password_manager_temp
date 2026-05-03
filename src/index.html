@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Vault</title>
+    <link rel="stylesheet" href="/styles.css" />
+    </style>
+  </head>
+  <body>
+    <h1>My Secure Vault</h1>
+
+    <!-- LOGIN SCREEN -->
+    <div id="login-screen">
+      <input
+        id="master-password"
+        type="password"
+        placeholder="Enter Master Password"
+        autocomplete="off"
+      />
+      <button id="unlock-btn">Unlock</button>
+      <p id="status-message"></p>
+    </div>
+
+    <!-- VAULT SCREEN (Hidden by default) -->
+    <div id="vault-screen" class="hidden">
+      <h2>Vault Unlocked 🔓</h2>
+      <p>Your session is active and the key is in memory.</p>
+      <button id="lock-btn">Lock Vault</button>
+    </div>
+
+    <!-- Link your logic -->
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
